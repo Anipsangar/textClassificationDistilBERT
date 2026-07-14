@@ -1,0 +1,8 @@
+*.pptx
+*.zip
+api/saved_model/
+__pycache__/
+*.txt
+.env
+.venv/
+venv/
